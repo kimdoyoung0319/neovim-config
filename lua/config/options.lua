@@ -27,3 +27,7 @@ vim.keymap.set('n', 'gd', vim.lsp.buf.definition, { noremap = true, silent = tru
 
 -- Remap 'gh' to 'show hover'. 
 vim.keymap.set('n', 'gh', vim.lsp.buf.hover, { noremap = true, silent = true, desc = 'Show Hover' })
+
+vim.keymap.set('n', '<leader>f', function()
+    vim.lsp.buf.format({ async = true })
+end, opts)
